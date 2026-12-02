@@ -33,22 +33,6 @@ function copyStaticAssets() {
   }
 }
 
-const buildOptions = {
-  entryPoints: {
-    background: 'src/background/index.ts',
-    content: 'src/content/index.ts',
-    options: 'src/options/options.ts',
-    popup: 'src/popup/popup.ts',
-  },
-  outdir: DIST_DIR,
-  bundle: true,
-  format: 'esm',
-  target: ['chrome116'],
-  sourcemap: true,
-  minify: false,
-  logLevel: 'info',
-};
-
 // Content script in MV3 without web_accessible_resources works most reliably as IIFE
 const contentBuildOptions = {
   entryPoints: {
